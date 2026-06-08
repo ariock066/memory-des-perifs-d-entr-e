@@ -1,0 +1,6 @@
+{
+  "name": "Jeu de Memory - Périphériques d'Entrée",
+  "description": "Un jeu de memory interactif et éducatif sur les périphériques d'entrée d'un ordinateur, avec modes Zen et Contre-la-montre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
